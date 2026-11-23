@@ -1,0 +1,68 @@
+{
+ "Dependency-Jaccard": {
+  "within_mean": 0.5778646466845533,
+  "cross_mean": 0.4955553247547241,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "primes:M",
+   "gauss:I+"
+  ],
+  "top_cross_sim": 0.7567763794772507
+ },
+ "Direct-premises": {
+  "within_mean": 0.26442335937335854,
+  "cross_mean": 0.11210749710908567,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "sqrt2:T",
+   "gauss:B"
+  ],
+  "top_cross_sim": 0.3668639053254438
+ },
+ "Vocabulary": {
+  "within_mean": 0.4259511134671144,
+  "cross_mean": 0.21514430152390512,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "primes:G",
+   "gauss:Gp"
+  ],
+  "top_cross_sim": 0.43333333333333335
+ },
+ "Rule-profile": {
+  "within_mean": 0.3264792549913076,
+  "cross_mean": 0.21747435456551237,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "primes:E+",
+   "gauss:Gp"
+  ],
+  "top_cross_sim": 0.8506493506493507
+ },
+ "Binder-profile": {
+  "within_mean": 0.2773715252939196,
+  "cross_mean": 0.16593681181943526,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "primes:E'",
+   "sqrt2:V"
+  ],
+  "top_cross_sim": 0.8052631578947368
+ },
+ "Module-EMD": {
+  "within_mean": 0.7477170433283401,
+  "cross_mean": 0.6888259157669124,
+  "n_within": 51,
+  "n_cross": 120,
+  "top_cross_pair": [
+   "primes:G",
+   "gauss:Gp"
+  ],
+  "top_cross_sim": 0.8810028026612186
+ }
+}

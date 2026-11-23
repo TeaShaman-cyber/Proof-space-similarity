@@ -53,6 +53,7 @@ To rerun only the analysis from the released export, without Lean:
 python3 analysis/lean_study.py
 python3 analysis/independence_check.py
 python3 analysis/spearman_roles.py
+python3 analysis/cross_theorem.py
 python3 analysis/posthoc_module_idf.py
 python3 analysis/make_radar.py --vertical   # needs matplotlib
 ```
