@@ -1,0 +1,2 @@
+Theorem. There is no finite set containing exactly the primes.
+Proof. Suppose, for contradiction, that S is a finite set and that S contains every prime (and only primes). Let N be the product of the elements of S, plus one. Then N is at least 2, so N has a least divisor q greater than 1, and q is prime. Since every prime lies in S, q is an element of S, and therefore q divides the product of the elements of S. But q also divides N, which is that product plus one. A prime cannot divide two consecutive integers, so q divides 1, which is absurd. Hence no such S exists.

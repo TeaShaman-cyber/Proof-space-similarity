@@ -1,0 +1,4 @@
+Lemma. For every finite set T there is a prime which is not an element of T.
+Proof of the lemma. Let T be finite and put M equal to one more than the product of all elements of T. As M is at least 2, its least nontrivial divisor r is a prime. If r belonged to T, it would divide the product of T as well as M, i.e. two consecutive numbers, which no prime does. So r is a prime outside T.
+Theorem. The primes do not form a finite set.
+Proof. If a finite set U consisted of all the primes, the lemma would give a prime r not in U; yet r, being prime, is in U. Contradiction.

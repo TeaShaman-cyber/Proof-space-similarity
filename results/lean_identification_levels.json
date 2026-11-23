@@ -1,0 +1,27 @@
+{
+ "levels": {
+  "primes:E,E'": "same direct premises",
+  "primes:E,E+": "kernel definitional equality (proof irrelevance)",
+  "primes:E,Eα": "identical term (α)",
+  "primes:E,M": "kernel definitional equality (proof irrelevance)",
+  "primes:E,G": "kernel definitional equality (proof irrelevance)",
+  "primes:E,F": "kernel definitional equality (proof irrelevance)",
+  "primes:E,Eu": "kernel definitional equality (proof irrelevance)",
+  "sqrt2:P,P'": "same direct premises",
+  "sqrt2:P,P+": "kernel definitional equality (proof irrelevance)",
+  "sqrt2:P,Pα": "identical term (α)",
+  "sqrt2:P,T": "kernel definitional equality (proof irrelevance)",
+  "sqrt2:P,V": "kernel definitional equality (proof irrelevance)",
+  "sqrt2:P,R": "kernel definitional equality (proof irrelevance)",
+  "gauss:I,I'": "kernel definitional equality (proof irrelevance)",
+  "gauss:I,I+": "kernel definitional equality (proof irrelevance)",
+  "gauss:I,Iα": "identical term (α)",
+  "gauss:I,Gp": "kernel definitional equality (proof irrelevance)",
+  "gauss:I,H": "kernel definitional equality (proof irrelevance)",
+  "gauss:I,B": "kernel definitional equality (proof irrelevance)"
+ },
+ "ted_approximated": [
+  "NF-TED",
+  "Term-TED"
+ ]
+}

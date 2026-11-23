@@ -1,0 +1,376 @@
+[
+ {
+  "theorem": "primes",
+  "label": "E",
+  "role": "base",
+  "raw_size": 62,
+  "nf_size": 287,
+  "steps": 11,
+  "truncated": false,
+  "premises": 33,
+  "closure": 5435,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 211
+ },
+ {
+  "theorem": "primes",
+  "label": "E'",
+  "role": "same",
+  "raw_size": 28,
+  "nf_size": 302,
+  "steps": 11,
+  "truncated": false,
+  "premises": 33,
+  "closure": 5435,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 204
+ },
+ {
+  "theorem": "primes",
+  "label": "E+",
+  "role": "finer",
+  "raw_size": 107,
+  "nf_size": 609,
+  "steps": 17,
+  "truncated": false,
+  "premises": 38,
+  "closure": 3920,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 348
+ },
+ {
+  "theorem": "primes",
+  "label": "Eα",
+  "role": "alpha",
+  "raw_size": 62,
+  "nf_size": 287,
+  "steps": 11,
+  "truncated": false,
+  "premises": 33,
+  "closure": 5435,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 211
+ },
+ {
+  "theorem": "primes",
+  "label": "M",
+  "role": "similar",
+  "raw_size": 31,
+  "nf_size": 151,
+  "steps": 3,
+  "truncated": false,
+  "premises": 20,
+  "closure": 3667,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 56
+ },
+ {
+  "theorem": "primes",
+  "label": "G",
+  "role": "similar",
+  "raw_size": 104,
+  "nf_size": 226,
+  "steps": 17,
+  "truncated": false,
+  "premises": 39,
+  "closure": 6145,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 184
+ },
+ {
+  "theorem": "primes",
+  "label": "F",
+  "role": "dissimilar",
+  "raw_size": 116,
+  "nf_size": 122,
+  "steps": 169,
+  "truncated": true,
+  "premises": 88,
+  "closure": 5842,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 869
+ },
+ {
+  "theorem": "primes",
+  "label": "Eu",
+  "role": "dissimilar",
+  "raw_size": 21,
+  "nf_size": 7,
+  "steps": 2,
+  "truncated": false,
+  "premises": 8,
+  "closure": 16247,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 50
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "P",
+  "role": "base",
+  "raw_size": 6385,
+  "nf_size": 12836,
+  "steps": 6,
+  "truncated": false,
+  "premises": 114,
+  "closure": 5030,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 164
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "P'",
+  "role": "same",
+  "raw_size": 154,
+  "nf_size": 9673,
+  "steps": 10,
+  "truncated": false,
+  "premises": 114,
+  "closure": 5030,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 215
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "P+",
+  "role": "finer",
+  "raw_size": 1222,
+  "nf_size": 7796,
+  "steps": 25,
+  "truncated": false,
+  "premises": 93,
+  "closure": 4542,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 358
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "Pα",
+  "role": "alpha",
+  "raw_size": 6385,
+  "nf_size": 12836,
+  "steps": 6,
+  "truncated": false,
+  "premises": 114,
+  "closure": 5030,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 164
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "T",
+  "role": "similar",
+  "raw_size": 5695,
+  "nf_size": 16169,
+  "steps": 25,
+  "truncated": false,
+  "premises": 123,
+  "closure": 3424,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 237
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "V",
+  "role": "similar",
+  "raw_size": 66,
+  "nf_size": 343,
+  "steps": 3,
+  "truncated": false,
+  "premises": 34,
+  "closure": 6499,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 51
+ },
+ {
+  "theorem": "sqrt2",
+  "label": "R",
+  "role": "dissimilar",
+  "raw_size": 158,
+  "nf_size": 152,
+  "steps": 3,
+  "truncated": false,
+  "premises": 41,
+  "closure": 11930,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 109
+ },
+ {
+  "theorem": "gauss",
+  "label": "I",
+  "role": "base",
+  "raw_size": 862,
+  "nf_size": 862,
+  "steps": 0,
+  "truncated": false,
+  "premises": 37,
+  "closure": 3803,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 32
+ },
+ {
+  "theorem": "gauss",
+  "label": "I'",
+  "role": "same",
+  "raw_size": 818,
+  "nf_size": 1514,
+  "steps": 2,
+  "truncated": false,
+  "premises": 35,
+  "closure": 3803,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 153
+ },
+ {
+  "theorem": "gauss",
+  "label": "I+",
+  "role": "finer",
+  "raw_size": 201,
+  "nf_size": 201,
+  "steps": 0,
+  "truncated": false,
+  "premises": 15,
+  "closure": 3592,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 72
+ },
+ {
+  "theorem": "gauss",
+  "label": "Iα",
+  "role": "alpha",
+  "raw_size": 862,
+  "nf_size": 862,
+  "steps": 0,
+  "truncated": false,
+  "premises": 37,
+  "closure": 3803,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 32
+ },
+ {
+  "theorem": "gauss",
+  "label": "Gp",
+  "role": "similar",
+  "raw_size": 212,
+  "nf_size": 531,
+  "steps": 4,
+  "truncated": false,
+  "premises": 44,
+  "closure": 3985,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 189
+ },
+ {
+  "theorem": "gauss",
+  "label": "H",
+  "role": "dissimilar",
+  "raw_size": 215,
+  "nf_size": 211,
+  "steps": 2,
+  "truncated": false,
+  "premises": 17,
+  "closure": 4591,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 106
+ },
+ {
+  "theorem": "gauss",
+  "label": "B",
+  "role": "dissimilar",
+  "raw_size": 4209,
+  "nf_size": 6274,
+  "steps": 2,
+  "truncated": false,
+  "premises": 108,
+  "closure": 15681,
+  "axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "source_tokens": 93
+ }
+]

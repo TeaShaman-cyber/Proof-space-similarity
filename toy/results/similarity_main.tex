@@ -1,0 +1,33 @@
+\begin{tabular}{l ccc c c}
+\toprule
+ & \multicolumn{3}{c}{similarity $s=1-d$} & & robustness\\
+\cmidrule(lr){2-4}\cmidrule(lr){6-6}
+Metric (Group) & (E,E$'$) & (E,G) & (E,F) & order & (E,E$^{+}$)\\
+ & \emph{same} & \emph{similar} & \emph{dissimilar} & & \emph{same}\\
+\midrule
+Raw TED (Syntactic) & 0.512 & 0.500 & 0.514 & \xmark & 0.756\\
+$\alpha$-TED (Syntactic) & 0.560 & 0.500 & 0.514 & \pmark & 0.756\\
+NF-TED (Syntactic) & 1.000 & 0.512 & 0.552 & \pmark & 0.779\\
+Rule-profile (Syntactic) & 1.000 & 0.729 & 0.643 & \cmark & 0.833\\
+\addlinespace
+Flow-linking (Structural) & 1.000 & 0.125 & 0.083 & \cmark & 0.429\\
+Hypothesis-usage (Structural) & 1.000 & 1.000 & 0.667 & \xmark & 1.000\\
+Signature (Structural) & 1.000 & 0.462 & 0.429 & \cmark & 0.727\\
+\addlinespace
+Dependency-Jaccard (Dependency \& Resource) & 1.000 & 0.429 & 0.333 & \cmark & 0.750\\
+Dependency-GED (Dependency \& Resource) & 1.000 & 0.500 & 0.405 & \cmark & 0.839\\
+Axiomatic-strength (Dependency \& Resource) & 1.000 & 1.000 & 0.333 & \xmark & 1.000\\
+MSC-EMD (Dependency \& Resource) & 1.000 & 0.652 & 0.407 & \cmark & 0.845\\
+Size-ratio (Dependency \& Resource) & 1.000 & 0.907 & 0.830 & \cmark & 0.645\\
+\addlinespace
+Herbrand-witness (Semantic) & 1.000 & 0.160 & 1.000 & \xmark & 1.000\\
+Query-trace (Semantic) & 1.000 & 0.142 & 1.000 & \xmark & 1.000\\
+Witness-magnitude (Semantic) & 1.000 & 0.530 & 1.000 & \xmark & 1.000\\
+\addlinespace
+NCD-term (Information-theoretic) & 0.930 & 0.429 & 0.352 & \cmark & 0.728\\
+NCD-text (Information-theoretic) & 0.306 & 0.304 & 0.272 & \cmark & 0.830\\
+\addlinespace
+Shortest 2-cell (Higher-categorical) & 0.067 & 0.000 & 0.000 & \pmark & 0.000\\
+Identification-level (Higher-categorical) & 0.750 & 0.000 & 0.250 & \pmark & 0.250\\
+\bottomrule
+\end{tabular}

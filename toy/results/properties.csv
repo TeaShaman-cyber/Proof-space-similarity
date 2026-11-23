@@ -1,0 +1,20 @@
+metric,group,P1 Reflexivity,P2 Symmetry,P3 Triangle inequality,P4 α-invariance,P5 Bureaucracy invariance,P6 Granularity robustness,P7 Discrimination,P8 Intuitive ordering,P9 Effective computability,P10 Informal applicability,score
+Raw TED,Syntactic,Y,Y,Y,N,N,Y,Y,N,Y,N,6
+α-TED,Syntactic,Y,Y,Y,Y,N,Y,Y,P,Y,N,7.5
+NF-TED,Syntactic,Y,Y,Y,Y,Y,Y,Y,P,P,N,8.0
+Rule-profile,Syntactic,Y,Y,Y,Y,Y,Y,Y,Y,P,N,8.5
+Flow-linking,Structural,Y,Y,Y,Y,Y,Y,Y,Y,P,N,8.5
+Hypothesis-usage,Structural,Y,Y,Y,Y,Y,N,P,N,P,P,6.5
+Signature,Structural,Y,Y,Y,Y,Y,Y,Y,Y,P,P,9.0
+Dependency-Jaccard,Dependency & Resource,Y,Y,Y,Y,Y,Y,Y,Y,Y,P,9.5
+Dependency-GED,Dependency & Resource,Y,Y,Y,Y,Y,Y,Y,Y,Y,P,9.5
+Axiomatic-strength,Dependency & Resource,Y,Y,Y,Y,Y,N,P,N,P,P,6.5
+MSC-EMD,Dependency & Resource,Y,Y,Y,Y,Y,Y,Y,Y,Y,P,9.5
+Size-ratio,Dependency & Resource,Y,Y,Y,Y,Y,N,Y,Y,P,P,8.0
+Herbrand-witness,Semantic,Y,Y,Y,Y,Y,N,P,N,P,P,6.5
+Query-trace,Semantic,Y,Y,Y,Y,Y,N,P,N,P,P,6.5
+Witness-magnitude,Semantic,Y,Y,Y,Y,Y,N,P,N,P,P,6.5
+NCD-term,Information-theoretic,N,N,Y,N,N,Y,Y,Y,Y,N,5
+NCD-text,Information-theoretic,N,N,Y,N,N,Y,Y,Y,Y,Y,6
+Shortest 2-cell,Higher-categorical,Y,Y,Y,Y,N,N,Y,P,P,N,6.0
+Identification-level,Higher-categorical,Y,Y,Y,Y,N,N,Y,P,P,N,6.0

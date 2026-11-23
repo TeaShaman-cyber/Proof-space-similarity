@@ -1,0 +1,311 @@
+{
+ "E": {
+  "description": "Euclid, by contradiction",
+  "raw_size": 74,
+  "nf_size": 78,
+  "nf_steps": 7,
+  "lemmas": [
+   "dvd_prod",
+   "lpf_dvd",
+   "lpf_prime",
+   "prime_dvd_succ",
+   "prod_ge2"
+  ],
+  "hypotheses_used": [
+   "Cover",
+   "Fin"
+  ],
+  "strength_level": 2,
+  "strength": "IΔ0+exp",
+  "n_links": 5,
+  "n_dep_nodes": 13,
+  "n_reducts": 128,
+  "witness_examples": {
+   "[]": 2,
+   "[2]": 3,
+   "[2, 3]": 7,
+   "[2, 3, 5, 7]": 211,
+   "[3, 5, 17]": 2
+  },
+  "trace_examples": {
+   "[2, 3]": [
+    7
+   ],
+   "[2, 3, 5, 7]": [
+    211
+   ],
+   "[3, 5, 17]": [
+    2
+   ]
+  },
+  "msc": {
+   "11A05": 0.2,
+   "11A51": 0.4,
+   "11A41": 0.2,
+   "11A25": 0.2
+  },
+  "signature": [
+   "Dvd",
+   "Fin",
+   "Ge2",
+   "Mem",
+   "Prime",
+   "add",
+   "lpf",
+   "prod"
+  ]
+ },
+ "E'": {
+  "description": "Euclid, lemma + corollary",
+  "raw_size": 94,
+  "nf_size": 78,
+  "nf_steps": 7,
+  "lemmas": [
+   "dvd_prod",
+   "lpf_dvd",
+   "lpf_prime",
+   "prime_dvd_succ",
+   "prod_ge2"
+  ],
+  "hypotheses_used": [
+   "Cover",
+   "Fin"
+  ],
+  "strength_level": 2,
+  "strength": "IΔ0+exp",
+  "n_links": 5,
+  "n_dep_nodes": 13,
+  "n_reducts": 10,
+  "witness_examples": {
+   "[]": 2,
+   "[2]": 3,
+   "[2, 3]": 7,
+   "[2, 3, 5, 7]": 211,
+   "[3, 5, 17]": 2
+  },
+  "trace_examples": {
+   "[2, 3]": [
+    7
+   ],
+   "[2, 3, 5, 7]": [
+    211
+   ],
+   "[3, 5, 17]": [
+    2
+   ]
+  },
+  "msc": {
+   "11A05": 0.2,
+   "11A51": 0.4,
+   "11A41": 0.2,
+   "11A25": 0.2
+  },
+  "signature": [
+   "Dvd",
+   "Fin",
+   "Ge2",
+   "Mem",
+   "Prime",
+   "add",
+   "lpf",
+   "prod"
+  ]
+ },
+ "E+": {
+  "description": "Euclid, finer-grained",
+  "raw_size": 119,
+  "nf_size": 121,
+  "nf_steps": 8,
+  "lemmas": [
+   "dvd_eq_r",
+   "dvd_mul",
+   "lpf_dvd",
+   "lpf_prime",
+   "mem_split",
+   "prime_dvd_succ",
+   "prod_ge2"
+  ],
+  "hypotheses_used": [
+   "Cover",
+   "Fin"
+  ],
+  "strength_level": 2,
+  "strength": "IΔ0+exp",
+  "n_links": 5,
+  "n_dep_nodes": 15,
+  "n_reducts": 256,
+  "witness_examples": {
+   "[]": 2,
+   "[2]": 3,
+   "[2, 3]": 7,
+   "[2, 3, 5, 7]": 211,
+   "[3, 5, 17]": 2
+  },
+  "trace_examples": {
+   "[2, 3]": [
+    7
+   ],
+   "[2, 3, 5, 7]": [
+    211
+   ],
+   "[3, 5, 17]": [
+    2
+   ]
+  },
+  "msc": {
+   "03B10": 0.14285714285714285,
+   "11A05": 0.14285714285714285,
+   "11A51": 0.2857142857142857,
+   "11A25": 0.2857142857142857,
+   "11A41": 0.14285714285714285
+  },
+  "signature": [
+   "Dvd",
+   "Eq",
+   "Fin",
+   "Ge2",
+   "Mem",
+   "Prime",
+   "add",
+   "del",
+   "lpf",
+   "mul",
+   "prod"
+  ]
+ },
+ "G": {
+  "description": "Goldbach (Fermat numbers)",
+  "raw_size": 92,
+  "nf_size": 86,
+  "nf_steps": 3,
+  "lemmas": [
+   "F_ge2",
+   "dvd_eq",
+   "fermat_coprime",
+   "lpf_dvd",
+   "lpf_prime",
+   "pigeon"
+  ],
+  "hypotheses_used": [
+   "Cover",
+   "Fin"
+  ],
+  "strength_level": 2,
+  "strength": "IΔ0+exp",
+  "n_links": 4,
+  "n_dep_nodes": 17,
+  "n_reducts": 8,
+  "witness_examples": {
+   "[]": 3,
+   "[2]": 3,
+   "[2, 3]": 5,
+   "[2, 3, 5, 7]": 17,
+   "[3, 5, 17]": 257
+  },
+  "trace_examples": {
+   "[2, 3]": [
+    3,
+    5
+   ],
+   "[2, 3, 5, 7]": [
+    3,
+    5,
+    17
+   ],
+   "[3, 5, 17]": [
+    3,
+    5,
+    17,
+    257
+   ]
+  },
+  "msc": {
+   "11A51": 0.5,
+   "03B10": 0.16666666666666666,
+   "11A05": 0.16666666666666666,
+   "05D10": 0.16666666666666666
+  },
+  "signature": [
+   "Dvd",
+   "Eq",
+   "F",
+   "Fin",
+   "Ge2",
+   "Le",
+   "Lt",
+   "Mem",
+   "Prime",
+   "card",
+   "lpf"
+  ]
+ },
+ "F": {
+  "description": "Furstenberg (topology)",
+  "raw_size": 101,
+  "nf_size": 94,
+  "nf_steps": 7,
+  "lemmas": [
+   "closed_open",
+   "comp_contra",
+   "gt1_ge2",
+   "lpf_dvd",
+   "lpf_prime",
+   "mem_umult",
+   "mult_closed",
+   "one_comp",
+   "open_unbounded",
+   "union_closed"
+  ],
+  "hypotheses_used": [
+   "AllPrime",
+   "Cover",
+   "Fin"
+  ],
+  "strength_level": 6,
+  "strength": "third-order arithmetic",
+  "n_links": 8,
+  "n_dep_nodes": 23,
+  "n_reducts": 128,
+  "witness_examples": {
+   "[]": 2,
+   "[2]": 3,
+   "[2, 3]": 7,
+   "[2, 3, 5, 7]": 211,
+   "[3, 5, 17]": 2
+  },
+  "trace_examples": {
+   "[2, 3]": [
+    7
+   ],
+   "[2, 3, 5, 7]": [
+    211
+   ],
+   "[3, 5, 17]": [
+    2
+   ]
+  },
+  "msc": {
+   "54A05": 0.30000000000000004,
+   "03E20": 0.15000000000000002,
+   "03F30": 0.1,
+   "11A51": 0.2,
+   "11A05": 0.05,
+   "11B25": 0.1,
+   "11A41": 0.1
+  },
+  "signature": [
+   "Closed",
+   "Comp",
+   "Dvd",
+   "Fin",
+   "Ge2",
+   "Gt",
+   "Mem",
+   "Mult",
+   "Open",
+   "Prime",
+   "UMult",
+   "lpf"
+  ]
+ }
+}

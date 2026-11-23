@@ -1,0 +1,12 @@
+{
+ "E,E'": "convertibility (2-cell)",
+ "E,E+": "same Herbrand content",
+ "E,G": "same conclusion (propositional truncation)",
+ "E,F": "same Herbrand content",
+ "E',E+": "same Herbrand content",
+ "E',G": "same conclusion (propositional truncation)",
+ "E',F": "same Herbrand content",
+ "E+,G": "same conclusion (propositional truncation)",
+ "E+,F": "same Herbrand content",
+ "G,F": "same conclusion (propositional truncation)"
+}

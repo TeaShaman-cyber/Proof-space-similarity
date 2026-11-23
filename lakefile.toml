@@ -1,0 +1,11 @@
+name = "proofdist"
+defaultTargets = ["ProofDist"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+# pinned to the revision the proofs were written against
+rev = "7dde1da6462d490beca415534c082b4f0435c9a9"
+
+[[lean_lib]]
+name = "ProofDist"

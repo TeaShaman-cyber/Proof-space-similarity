@@ -1,0 +1,36 @@
+{
+ "primes/E": [],
+ "primes/E'": [],
+ "primes/E+": [],
+ "primes/M": [
+  "Nat.exists_infinite_primes"
+ ],
+ "primes/G": [],
+ "primes/F": [],
+ "primes/Eu": [
+  "Nat.Primes.not_summable_one_div",
+  "not_summable_one_div_on_primes",
+  "one_half_le_sum_primes_ge_one_div",
+  "Nat.smoothNumbersUpTo_card_le",
+  "Nat.smoothNumbersUpTo_subset_image",
+  "Nat.eq_prod_primes_mul_sq_of_mem_smoothNumbers",
+  "Nat.mem_smoothNumbers'",
+  "_private.Mathlib.NumberTheory.SmoothNumbers.0.Nat.mem_smoothNumbers'._simp_1_1",
+  "Nat.mem_factoredNumbers'",
+  "Nat.exists_infinite_primes"
+ ],
+ "sqrt2/P": [],
+ "sqrt2/P'": [],
+ "sqrt2/P+": [],
+ "sqrt2/T": [],
+ "sqrt2/V": [],
+ "sqrt2/R": [
+  "irrational_sqrt_two"
+ ],
+ "gauss/I": [],
+ "gauss/I'": [],
+ "gauss/I+": [],
+ "gauss/Gp": [],
+ "gauss/H": [],
+ "gauss/B": []
+}

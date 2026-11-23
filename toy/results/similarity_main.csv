@@ -1,0 +1,20 @@
+metric,group,"s(E,E') [same]","s(E,G) [similar]","s(E,F) [dissimilar]","s(E,E+) [same (finer encoding)]",intuitive order
+Raw TED,Syntactic,0.512,0.500,0.514,0.756,N
+α-TED,Syntactic,0.560,0.500,0.514,0.756,P
+NF-TED,Syntactic,1.000,0.512,0.552,0.779,P
+Rule-profile,Syntactic,1.000,0.729,0.643,0.833,Y
+Flow-linking,Structural,1.000,0.125,0.083,0.429,Y
+Hypothesis-usage,Structural,1.000,1.000,0.667,1.000,N
+Signature,Structural,1.000,0.462,0.429,0.727,Y
+Dependency-Jaccard,Dependency & Resource,1.000,0.429,0.333,0.750,Y
+Dependency-GED,Dependency & Resource,1.000,0.500,0.405,0.839,Y
+Axiomatic-strength,Dependency & Resource,1.000,1.000,0.333,1.000,N
+MSC-EMD,Dependency & Resource,1.000,0.652,0.407,0.845,Y
+Size-ratio,Dependency & Resource,1.000,0.907,0.830,0.645,Y
+Herbrand-witness,Semantic,1.000,0.160,1.000,1.000,N
+Query-trace,Semantic,1.000,0.142,1.000,1.000,N
+Witness-magnitude,Semantic,1.000,0.530,1.000,1.000,N
+NCD-term,Information-theoretic,0.930,0.429,0.352,0.728,Y
+NCD-text,Information-theoretic,0.306,0.304,0.272,0.830,Y
+Shortest 2-cell,Higher-categorical,0.067,0.000,0.000,0.000,P
+Identification-level,Higher-categorical,0.750,0.000,0.250,0.250,P

@@ -1,0 +1,19 @@
+metric,group,P1 Reflexivity,P2 Symmetry,P3 Triangle inequality,P4 α-invariance,P5 Bureaucracy invariance,P6 Granularity robustness,P7 Discrimination,P8 Intuitive ordering,P9 Effective computability,P10 Informal applicability,score
+Source-edit,Syntactic,Y,Y,Y,N,N,Y,Y,P,Y,Y,7.5
+Term-TED,Syntactic,Y,Y,Y,Y,N,P,Y,N,P,N,6.0
+NF-TED,Syntactic,Y,Y,Y,Y,N,P,Y,Y,P,N,7.0
+Rule-profile,Syntactic,Y,Y,Y,Y,P,N,Y,P,P,N,6.5
+Vocabulary,Structural,Y,Y,Y,Y,P,P,Y,P,Y,P,8.0
+Typeclass-footprint,Structural,Y,Y,Y,Y,Y,N,N,N,Y,P,6.5
+Binder-profile,Structural,Y,Y,Y,Y,N,P,Y,P,Y,N,7.0
+Direct-premises,Dependency & Resource,Y,Y,Y,Y,P,P,Y,P,Y,P,8.0
+Dependency-Jaccard,Dependency & Resource,Y,Y,Y,Y,Y,P,Y,Y,Y,P,9.0
+Dependency-GED,Dependency & Resource,Y,Y,Y,Y,Y,P,Y,Y,Y,P,9.0
+Axiom-profile,Dependency & Resource,Y,Y,Y,Y,Y,N,N,N,Y,N,6
+Module-EMD,Dependency & Resource,Y,Y,Y,Y,Y,P,Y,P,Y,P,8.5
+Size-ratio,Dependency & Resource,Y,Y,Y,Y,P,N,Y,P,P,P,7.0
+Kernel-defeq,Semantic,Y,Y,Y,Y,Y,N,N,N,Y,N,6
+NCD-source,Information-theoretic,N,N,Y,N,N,Y,Y,P,Y,Y,5.5
+NCD-term,Information-theoretic,N,N,Y,N,N,Y,Y,Y,Y,N,5
+Shortest 2-cell,Higher-categorical,Y,Y,Y,Y,N,N,Y,N,P,N,5.5
+Identification-level,Higher-categorical,Y,Y,Y,Y,N,N,Y,N,P,N,5.5
