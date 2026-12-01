@@ -10,7 +10,7 @@ We now live in the age of machine-generated mathematics. This project asks how f
 1. **Kernel study:** a small Curry–Howard kernel with five machine-checked proofs that there are infinitely many primes (Euclid, a rewrite of Euclid, a finer-grained Euclid, Goldbach, Furstenberg). Includes Herbrand-witness extraction by realizability.
 2. **Lean 4 / Mathlib study:** three theorems (infinitude of primes, irrationality of √2, Gauss's sum), 19 proofs plus 3 α-variants, and 18 measures extracted automatically from the elaborated proof terms and the Mathlib dependency closure.
 
-The paper is available on arXiv (identifier to be added).
+The paper is available on arXiv 	arXiv:2611.31811
 
 ## Repository layout
 
@@ -73,4 +73,4 @@ python3 analysis/make_radar.py --vertical   # needs matplotlib
 
 ## Citation
 
-Please cite the arXiv version of the paper (identifier to be added).
+Please cite the arXiv version of the paper: arXiv:2611.31811
