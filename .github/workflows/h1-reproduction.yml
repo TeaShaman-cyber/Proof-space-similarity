@@ -10,9 +10,14 @@ permissions:
 jobs:
   baseline:
     strategy:
+      fail-fast: false
       matrix:
-        python: ['3.9', '3.11']
-    runs-on: ubuntu-latest
+        include:
+          - python: '3.9'
+            runner: ubuntu-22.04
+          - python: '3.11'
+            runner: ubuntu-latest
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
