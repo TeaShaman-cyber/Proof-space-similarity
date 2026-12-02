@@ -71,9 +71,10 @@ class ExportBaseline(unittest.TestCase):
                 encoding="utf-8", newline=""
             ) as f:
                 rows = list(csv.reader(f))
-            expected = dict(zip(rows[0][2:], next(
-                row[2:] for row in rows if row[0] == "Dependency-Jaccard"
-            ), strict=True))
+            labels = rows[0][2:]
+            values = next(row[2:] for row in rows if row[0] == "Dependency-Jaccard")
+            self.assertEqual(len(labels), len(values))
+            expected = dict(zip(labels, values))
             for p, s in group:
                 if p["role"] in ("base", "alpha"):
                     continue
