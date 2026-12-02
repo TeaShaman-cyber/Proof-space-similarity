@@ -1,0 +1,124 @@
+name: H1 export reproduction
+on:
+  push:
+    branches: [theseus/h1-export-baseline]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python: '3.9'
+            runner: ubuntu-22.04
+          - python: '3.11'
+            runner: ubuntu-latest
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python3 -B -m unittest discover -s tests -v
+      - run: python3 -B research/compare_export.py --released export/proofs.json --fresh export/proofs.json --out "$RUNNER_TEMP/self-check.json"
+  fresh-h1:
+    # Execute the pinned author's Lean sources only in the project-owned
+    # reproduction branch, not in external pull requests.
+    if: github.repository == 'TeaShaman-cyber/Proof-space-similarity' && github.ref == 'refs/heads/theseus/h1-export-baseline'
+    needs: baseline
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.11'
+      - name: Freeze original source and released export
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --exit-code c8c2fcf8df475c804a4940b0325832962e6f2737 HEAD -- ProofDist.lean ProofDist lakefile.toml lean-toolchain export/proofs.json
+          test "$(cat lean-toolchain)" = 'leanprover/lean4:v4.37.0-rc1'
+          mkdir -p "$RUNNER_TEMP/h1"
+          cp export/proofs.json "$RUNNER_TEMP/h1/released.json"
+          echo "b04282abee424ba567f8af3433330df5ac79763a5a297550f89c4759a82f4435  $RUNNER_TEMP/h1/released.json" | sha256sum -c
+      - name: Install pinned elan
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --proto '=https' --tlsv1.2 --output "$RUNNER_TEMP/elan.tar.gz" https://github.com/leanprover/elan/releases/download/v4.2.3/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo "df0b2b3a439961ffcbb3985214365ffe40f49bc871df04dff268c7d8e21ca8b2  $RUNNER_TEMP/elan.tar.gz" | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/elan"
+          tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP/elan"
+          "$RUNNER_TEMP/elan/elan-init" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve dependencies and record actual environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 7dde1da6462d490beca415534c082b4f0435c9a9
+          lake env lean --version | tee "$RUNNER_TEMP/h1/lean-version.txt"
+          grep -F '4.37.0-rc1' "$RUNNER_TEMP/h1/lean-version.txt"
+          cp lake-manifest.json "$RUNNER_TEMP/h1/lake-manifest.json"
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          manifest = json.loads(Path("lake-manifest.json").read_text())
+          pins = {}
+          for package in manifest["packages"]:
+              name, revision = package["name"], package["rev"]
+              path = Path(".lake/packages") / name
+              observed = subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
+              if observed != revision:
+                  raise ValueError(f"resolved dependency mismatch: {name}")
+              pins[name] = observed
+          receipt = {"source_commit": "c8c2fcf8df475c804a4940b0325832962e6f2737",
+                     "runner_head": os.environ["GITHUB_SHA"], "run_id": os.environ["GITHUB_RUN_ID"],
+                     "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"], "resolved_packages": pins,
+                     "original_transitive_manifest": "UNAVAILABLE"}
+          (Path(os.environ["RUNNER_TEMP"])/"h1/environment.json").write_text(json.dumps(receipt, sort_keys=True, indent=2)+"\n")
+          PY
+      - name: Build original proofs and extract fresh graph
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake exe cache get
+          lake build
+          lake --no-build build
+          cmp lake-manifest.json "$RUNNER_TEMP/h1/lake-manifest.json"
+          rm export/proofs.json
+          lake env lean ProofDist/RunExport.lean | tee "$RUNNER_TEMP/h1/export.log"
+          test -s export/proofs.json
+          cp export/proofs.json "$RUNNER_TEMP/h1/fresh.json"
+          git diff --exit-code c8c2fcf8df475c804a4940b0325832962e6f2737 HEAD -- ProofDist.lean ProofDist lakefile.toml lean-toolchain
+          git diff --exit-code -- ProofDist.lean ProofDist lakefile.toml lean-toolchain
+      - name: Independently compare released and fresh export
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B research/compare_export.py --released "$RUNNER_TEMP/h1/released.json" --fresh "$RUNNER_TEMP/h1/fresh.json" --out "$RUNNER_TEMP/h1/comparison.json"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: h1-fresh-reproduction
+          path: |
+            ${{ runner.temp }}/h1/environment.json
+            ${{ runner.temp }}/h1/lean-version.txt
+            ${{ runner.temp }}/h1/lake-manifest.json
+            ${{ runner.temp }}/h1/fresh.json
+            ${{ runner.temp }}/h1/export.log
+            ${{ runner.temp }}/h1/comparison.json
+          if-no-files-found: warn
+          retention-days: 7
